@@ -22696,5 +22696,20 @@
     "Credentials saved, but the workflow wasn’t moved to the private link: {msg}. Click Update to retry.": "Credentials saved, but the workflow wasn’t moved to the private link: {msg}. Click Update to retry.",
     "Workflow now connects through {name}.": "Workflow now connects through {name}.",
     "Workflow no longer connects through a private link.": "Workflow no longer connects through a private link.",
-    "Credentials saved, but the workflow’s private link wasn’t updated: {msg}. Click Update to retry.": "Credentials saved, but the workflow’s private link wasn’t updated: {msg}. Click Update to retry."
+    "Credentials saved, but the workflow’s private link wasn’t updated: {msg}. Click Update to retry.": "Credentials saved, but the workflow’s private link wasn’t updated: {msg}. Click Update to retry.",
+    "No page name": "No page name",
+    "Text on the report": "Text on the report",
+    "Page:": "Page:",
+    "Visualizations of an SSRS report": "Visualizations of an SSRS report",
+    "Dataset field": "Dataset field",
+    "SSRS Dataset Field": "SSRS Dataset Field",
+    "SSRS Visualization": "SSRS Visualization",
+    "Visualization field": "Visualization field",
+    "SSRS Visualization Field": "SSRS Visualization Field",
+    "Databricks Dashboard Measure": "Databricks Dashboard Measure",
+    "Databricks Dashboard Dimension": "Databricks Dashboard Dimension",
+    "Measures & Dimensions": "Measures & Dimensions",
+    "Cloud identity": "Cloud identity",
+    "The cloud roles Atlan uses to read from your sources, such as an AWS IAM role.": "The cloud roles Atlan uses to read from your sources, such as an AWS IAM role.",
+    "You’ll add and manage cloud roles for Atlan here.": "You’ll add and manage cloud roles for Atlan here."
 }

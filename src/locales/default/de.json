@@ -22737,5 +22737,9 @@
     "Schedule paused. Scheduled runs will not start until you resume it. Atlan pauses a schedule after repeated failed runs, so fix the cause before resuming.": "Schedule paused. Scheduled runs will not start until you resume it. Atlan pauses a schedule after repeated failed runs, so fix the cause before resuming.",
     "Fabric App": "Fabric App",
     "Install latest app versions": "Install latest app versions",
-    "Where is it deployed?": "Where is it deployed?"
+    "Where is it deployed?": "Where is it deployed?",
+    "Select term": "Select term",
+    "Term Field": "Term Field",
+    "User Field": "User Field",
+    "Group Field": "Group Field"
 }
